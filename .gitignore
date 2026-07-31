@@ -1,0 +1,34 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*.tmp
+*~
+
+# Local Neovim runtime artifacts, if they appear in this repo
+.view/
+sessions/
+Session.vim
+session.vim
+shada/
+swap/
+undo/
+backup/
+
+# Generated spell files; keep custom *.add dictionaries if you create them
+spell/*.spl
+spell/*.sug
+
+# Plugin install directories should live under stdpath("data"), not config
+lazy/
+pack/
+plugged/
+site/
+
+# Local-only secrets or machine-specific overrides
+.local.lua
+*.local.lua
+.env
+.env.*
